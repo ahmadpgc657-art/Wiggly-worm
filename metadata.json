@@ -1,0 +1,5 @@
+{
+  "name": "Wiggly Worm (Staggering Beauty Clone)",
+  "description": "A recreate of the famous Staggering Beauty website. Move your mouse slowly for a wiggle, shake vigorously for a surprise.",
+  "requestFramePermissions": []
+}
